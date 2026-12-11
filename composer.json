@@ -1,0 +1,22 @@
+{
+	"name": "weelloow/wee-white-label",
+	"description": "Wee-White-Label: rebrand the WeellooW theme and builder.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9.6",
+		"yoast/phpunit-polyfills": "^2.0"
+	},
+	"scripts": {
+		"test": "WEE_BUILDER_CORE_FILE=../wee-builder/wee-builder.php vendor/bin/phpunit"
+	},
+	"config": {
+		"sort-packages": true,
+		"platform": {
+			"php": "8.1.0"
+		}
+	}
+}

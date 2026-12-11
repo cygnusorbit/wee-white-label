@@ -1,0 +1,10 @@
+.DS_Store
+.phpunit.result.cache
+.phpunit.cache/
+vendor/
+node_modules/
+*.bak
+*.zip
+*.log
+.patch-backups/
+__pycache__
