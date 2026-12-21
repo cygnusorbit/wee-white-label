@@ -8,3 +8,14 @@ node_modules/
 *.log
 .patch-backups/
 __pycache__
+
+# --- clean push (patch 928) ---
+._*
+*.pyc
+*.orig
+*.rej
+*.tmp
+.env
+.idea/
+.vscode/
+*.swp

@@ -42,7 +42,8 @@ class BrandingTest extends WP_UnitTestCase {
 
 		$this->assertArrayNotHasKey( 'weelloow-status', $pages );
 		$this->assertArrayHasKey( 'weelloow', $pages );
-		$this->assertArrayHasKey( 'wee-white-label', $pages, 'the settings screen is always there' );
+		// The settings screen is its own top-level menu (Wee Branding), not a shell page.
+		$this->assertArrayNotHasKey( 'wee-white-label', $pages );
 	}
 
 	public function test_plugin_rows_are_renamed_or_hidden(): void {
