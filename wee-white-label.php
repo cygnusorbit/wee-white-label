@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Wee-White-Label
  * Description:       White label add-on for the WeellooW family: rebrand the theme and builder.
- * Version:           1.0.5
+ * Version:           1.0.6
  * Requires at least: 7.0
  * Requires PHP:      8.1
  * Author:            WeellooW
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WEE_WHITE_LABEL_VERSION', '1.0.5' );
+define( 'WEE_WHITE_LABEL_VERSION', '1.0.6' );
 define( 'WEE_WHITE_LABEL_FILE', __FILE__ );
 define( 'WEE_WHITE_LABEL_PATH', plugin_dir_path( __FILE__ ) );
 
