@@ -46,7 +46,9 @@ final class Page {
 	}
 
 	public static function menu(): void {
-		add_menu_page( __( 'Wee Branding', 'wee-white-label' ), __( 'Wee Branding', 'wee-white-label' ), 'manage_options', self::SLUG, array( self::class, 'render' ), 'dashicons-tag', 59 );
+		// Directly under WeellooW (position 3), with the WeellooW logo when Wee-Builder is active. wee-patch-1093
+		$icon = class_exists( '\\WeeBuilder\\Admin\\Shell' ) && '' !== \WeeBuilder\Admin\Shell::menu_icon() ? \WeeBuilder\Admin\Shell::menu_icon() : 'dashicons-tag';
+		add_menu_page( __( 'Wee Branding', 'wee-white-label' ), __( 'Wee Branding', 'wee-white-label' ), 'manage_options', self::SLUG, array( self::class, 'render' ), $icon, '3.1' );
 
 		// The old White Label address keeps working: it opens the WeellooW tab.
 		$hook = add_submenu_page( '', __( 'White Label', 'wee-white-label' ), '', 'manage_options', self::LEGACY, '__return_null' );
