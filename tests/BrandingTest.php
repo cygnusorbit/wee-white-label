@@ -19,7 +19,18 @@ class BrandingTest extends WP_UnitTestCase {
 		Settings::save( array( 'enabled' => '1' ) + $values );
 	}
 
+	public function test_default_name_without_the_theme(): void {
+		add_filter( 'template', static fn() => 'other-theme' );
+
+		$this->assertSame( 'Wee Builder', \WeeBuilder\Admin\Shell::brand()['name'] );
+
+		$this->on( array( 'brand_name' => 'Acme' ) );
+
+		$this->assertSame( 'Acme', \WeeBuilder\Admin\Shell::brand()['name'] );
+	}
+
 	public function test_nothing_changes_while_off(): void {
+		add_filter( 'template', static fn() => 'weelloow' );
 		Settings::save( array( 'brand_name' => 'Acme' ) );
 
 		$this->assertSame( 'WeellooW', \WeeBuilder\Admin\Shell::brand()['name'] );
