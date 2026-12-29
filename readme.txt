@@ -1,9 +1,9 @@
 === Wee-White-Label ===
-Contributors: cygnusorbit
+Contributors: 1hotdesigns
 Requires at least: 7.0
 Tested up to: 7.0
 Requires PHP: 8.1
-Stable tag: 1.0.8
+Stable tag: 1.0.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,9 @@ Wee-White-Label is part of the WeellooW family: WeellooW (theme), Wee-Builder (b
 2. Activate it in the WordPress admin.
 
 == Changelog ==
+
+= 1.0.9 =
+* Author is now 1HotDesigns (1hotdesigns.com) in the plugin header and the readme.
 
 = 1.0.8 =
 * Tests only: menu name with and without the WeellooW theme (patch 1500).
